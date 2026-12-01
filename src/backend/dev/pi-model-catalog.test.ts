@@ -25,7 +25,13 @@ test("local catalog handles resolve to the matching provider routes", async () =
     { preconnect: fetch.preconnect },
   );
   try {
-    for (const provider of ["google", "openai", "anthropic", "openrouter"]) {
+    for (const provider of [
+      "google",
+      "openai",
+      "anthropic",
+      "openrouter",
+      "zai",
+    ]) {
       await createOrUpdateLocalProvider({
         storageDir,
         providerType: provider,
@@ -63,6 +69,7 @@ test("local catalog handles resolve to the matching provider routes", async () =
         ["gpt-6.2-astra", "gpt-6.2-sol"],
       ],
       ["anthropic", "anthropic-messages", ["claude-fable-5-2"]],
+      ["zai", "openai-completions", ["glm-5.4"]],
       [
         "openrouter",
         "openai-completions",

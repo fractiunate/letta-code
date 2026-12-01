@@ -2,7 +2,7 @@ diff --git a/dist/api/openai-completions.js b/dist/api/openai-completions.js
 index 7ba85d53d8dffaef8bc761eca0ad3000037704fa..e99105102627c6cddd434401721fb1bbb976b2a1 100644
 --- a/dist/api/openai-completions.js
 +++ b/dist/api/openai-completions.js
-@@ -855,6 +855,16 @@
+@@ -804,6 +804,16 @@
      }
      return false;
  }
@@ -19,7 +19,7 @@ index 7ba85d53d8dffaef8bc761eca0ad3000037704fa..e99105102627c6cddd434401721fb1bb
  export function convertMessages(model, context, compat, options) {
      const normalizedContext = resolveTranscript(context, compat.supportsMidConvoSystemMessages);
      const params = [];
-@@ -879,7 +889,7 @@
+@@ -828,7 +838,7 @@
              const prefix = callId.slice(0, Math.max(1, 40 - hash.length - 1));
              return `${prefix}_${hash}`;
          }
