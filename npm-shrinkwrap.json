@@ -5094,7 +5094,7 @@
       "version": "0.34.77",
       "dependencies": {
         "@cursor/sdk": "1.1.0",
-        "@earendil-works/pi-ai": "^1.6.0",
+        "@earendil-works/pi-ai": "1.7.0",
         "@letta-ai/letta-agent-sdk": "0.8.38",
         "@letta-ai/letta-client": "^1.10.2",
         "@letta-ai/trajectory": "0.2.0",
